@@ -2,7 +2,7 @@ from flask import Flask, render_template, request, redirect, url_for, session
 import random
 
 app = Flask(__name__)
-app.secret_key = 'super_secret_key_here'  # ضروري جداً لتشغيل الجلسات (Sessions)
+app.secret_key = 'super_secret_key_here'  # مفتاح سري ضروري لتشغيل الجلسات (Sessions)
 
 @app.route('/')
 def home():
